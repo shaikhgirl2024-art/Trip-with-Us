@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIP WITH US - Aap Ka Safar Yahan Se Shuru Hota Hai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Smooth scrolling behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom font for Urdu and English */
+        body {
+            font-family: 'Inter', 'Noto Nastaliq Urdu', sans-serif;
+        }
+        /* Style for active navigation link */
+        .nav-link.active {
+            color: #14b8a6; /* teal-500 */
+            border-bottom: 2px solid #14b8a6;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header & Navigation Bar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <!-- SVG Logo -->
+                <svg class="h-8 w-8 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                </svg>
+                <span class="text-2xl font-bold text-gray-800">TRIP WITH US</span>
+            </a>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#home" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Home</a>
+                <a href="./tours.html" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Tour</a>
+                <a href="#treks" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Treks</a>
+                <a href="#expedition" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Expedition</a>
+                <a href="#experience" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Experience</a>
+                <a href="#destination" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Destination</a>
+                <a href="#short-trips" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Short Trips</a>
+                <a href="#blog" class="nav-link text-gray-600 hover:text-teal-600 transition duration-300">Blog</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-800 focus:outline-none">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#home" class="block py-2 text-gray-600 hover:text-teal-600">Home</a>
+            <a href="./tours.html" class="block py-2 text-gray-600 hover:text-teal-600">Tour</a>
+            <a href="#treks" class="block py-2 text-gray-600 hover:text-teal-600">Treks</a>
+            <a href="#expedition" class="block py-2 text-gray-600 hover:text-teal-600">Expedition</a>
+            <a href="#experience" class="block py-2 text-gray-600 hover:text-teal-600">Experience</a>
+            <a href="#destination" class="block py-2 text-gray-600 hover:text-teal-600">Destination</a>
+            <a href="#short-trips" class="block py-2 text-gray-600 hover:text-teal-600">Short Trips</a>
+            <a href="#blog" class="block py-2 text-gray-600 hover:text-teal-600">Blog</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Home Section -->
+        <section id="home" class="relative h-screen bg-cover bg-center" style="background-image: url('https://placehold.co/1920x1080/334155/e2e8f0?text=Hunza+Valley');">
+            <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+            <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-4">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-4 animate-fade-in-down">Aap Ka Agla Safar</h1>
+                <p class="text-lg md:text-2xl mb-8 animate-fade-in-up">Pakistan Ki Khubsurti Ko Hamare Sath Dekhein</p>
+                <a href="./tours.html" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">Tours Dekhein</a>
+            </div>
+        </section>
+
+        <!-- Section Title Component -->
+        <div class="text-center my-12 md:my-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">Our Offerings</h2>
+            <div class="inline-block w-24 h-1 bg-teal-500 rounded"></div>
+        </div>
+
+        <!-- 2. Tour Section -->
+        <section id="tour" class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h3 class="text-center text-3xl font-bold mb-10">Popular Tours</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Tour Card 1 -->
+                    <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/0ea5e9/ffffff?text=Naran+Kaghan" alt="Naran Kaghan Tour" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Naran Kaghan Valley Tour</h4>
+                            <p class="text-gray-600 mb-4">Jheel Saif-ul-Malook aur Babusar Top ki khubsurti ka anubhav karein.</p>
+                            <a href="./tours.html" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-300">Details</a>
+                        </div>
+                    </div>
+                    <!-- Tour Card 2 -->
+                    <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/84cc16/ffffff?text=Skardu" alt="Skardu Tour" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Skardu & Deosai Plains</h4>
+                            <p class="text-gray-600 mb-4">Duniya ki doosri buland tareen satah murtafa Deosai explore karein.</p>
+                            <a href="./tours.html" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-300">Details</a>
+                        </div>
+                    </div>
+                    <!-- Tour Card 3 -->
+                    <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/f97316/ffffff?text=Fairy+Meadows" alt="Fairy Meadows Tour" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">Fairy Meadows & Nanga Parbat</h4>
+                            <p class="text-gray-600 mb-4">Nanga Parbat ke base camp tak ek yadgar safar.</p>
+                            <a href="./tours.html" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-300">Details</a>
+                        </div>
+                    </div>
+                </div>
+                 <div class="text-center mt-12">
+                    <a href="./tours.html" class="bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">View All Tours</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Treks Section -->
+        <section id="treks" class="py-16">
+            <div class="container mx-auto px-6">
+                <h3 class="text-center text-3xl font-bold mb-10">Challenging Treks</h3>
+                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Trek Card 1 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg cursor-pointer">
+                        <img src="https://placehold.co/600x800/dc2626/ffffff?text=K2+Base+Camp" alt="K2 Base Camp" class="w-full h-96 object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-500 flex items-end">
+                            <div class="p-6 text-white">
+                                <h4 class="text-2xl font-bold">K2 Base Camp Trek</h4>
+                                <p class="opacity-0 group-hover:opacity-100 transition duration-500 mt-2">Duniya ki doosri buland tareen choti ke qadmon mein.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Trek Card 2 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg cursor-pointer">
+                        <img src="https://placehold.co/600x800/d97706/ffffff?text=Gondogoro+La" alt="Gondogoro La Trek" class="w-full h-96 object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-500 flex items-end">
+                            <div class="p-6 text-white">
+                                <h4 class="text-2xl font-bold">Gondogoro La Trek</h4>
+                                <p class="opacity-0 group-hover:opacity-100 transition duration-500 mt-2">Karakoram ke manazir ka ek mushkil lekin dilkash trek.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Trek Card 3 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg cursor-pointer">
+                        <img src="https://placehold.co/600x800/65a30d/ffffff?text=Rush+Lake+Trek" alt="Rush Lake Trek" class="w-full h-96 object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-500 flex items-end">
+                            <div class="p-6 text-white">
+                                <h4 class="text-2xl font-bold">Rush Lake Trek</h4>
+                                <p class="opacity-0 group-hover:opacity-100 transition duration-500 mt-2">Pakistan ki buland tareen jheel ki taraf ek khubsurat trek.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Expedition Section -->
+        <section id="expedition" class="py-16 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h3 class="text-3xl font-bold mb-4">High-Altitude Expeditions</h3>
+                <p class="max-w-3xl mx-auto text-gray-600 mb-10">Tajurbekar climbers ke liye jo 8000 meter se buland chotiyon ko sar karna chahte hain. Hum Broad Peak, Gasherbrum I & II, aur Spantik Peak ke liye expeditions organize karte hain.</p>
+                <div class="flex justify-center space-x-4">
+                    <div class="text-center p-4 rounded-lg hover:bg-teal-50 transition duration-300">
+                        <div class="text-4xl font-bold text-teal-600">8,047m</div>
+                        <div class="text-gray-700">Broad Peak</div>
+                    </div>
+                     <div class="text-center p-4 rounded-lg hover:bg-teal-50 transition duration-300">
+                        <div class="text-4xl font-bold text-teal-600">8,080m</div>
+                        <div class="text-gray-700">Gasherbrum I</div>
+                    </div>
+                     <div class="text-center p-4 rounded-lg hover:bg-teal-50 transition duration-300">
+                        <div class="text-4xl font-bold text-teal-600">7,027m</div>
+                        <div class="text-gray-700">Spantik Peak</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Experience Section -->
+        <section id="experience" class="py-16">
+            <div class="container mx-auto px-6">
+                <h3 class="text-center text-3xl font-bold mb-10">Cultural Experiences</h3>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <img src="https://placehold.co/600x400/4f46e5/ffffff?text=Kalash+Valley" alt="Kalash Valley" class="rounded-lg shadow-lg">
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-bold mb-3">Kalash Valley Festival</h4>
+                        <p class="text-gray-600 mb-4">Kalash ke logon ke rangarang culture aur festivals mein shaamil hon. Unke unique riwayaat aur tarz-e-zindagi ko qareeb se dekhein.</p>
+                         <h4 class="text-2xl font-bold mb-3 mt-6">Food Tours</h4>
+                        <p class="text-gray-600">Lahore aur Karachi ke zaiqedaar khanon se lutf andoz hon. Hum aapko sheher ke behtareen khanon ki galiyon mein le jaenge.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Destination Section -->
+        <section id="destination" class="py-16 bg-white">
+             <div class="container mx-auto px-6">
+                 <h3 class="text-center text-3xl font-bold mb-10">Top Destinations</h3>
+                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="group relative rounded-lg overflow-hidden h-64">
+                        <img src="https://placehold.co/400x500/0891b2/ffffff?text=Swat" class="w-full h-full object-cover" alt="Swat">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition duration-300">Swat</span>
+                        </div>
+                    </div>
+                    <div class="group relative rounded-lg overflow-hidden h-64 col-span-2">
+                        <img src="https://placehold.co/800x500/be185d/ffffff?text=Hunza" class="w-full h-full object-cover" alt="Hunza">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-3xl font-bold opacity-0 group-hover:opacity-100 transition duration-300">Hunza</span>
+                        </div>
+                    </div>
+                     <div class="group relative rounded-lg overflow-hidden h-64">
+                        <img src="https://placehold.co/400x500/581c87/ffffff?text=Chitral" class="w-full h-full object-cover" alt="Chitral">
+                         <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition duration-300">Chitral</span>
+                        </div>
+                    </div>
+                     <div class="group relative rounded-lg overflow-hidden h-64 col-span-2">
+                        <img src="https://placehold.co/800x500/15803d/ffffff?text=Neelum+Valley" class="w-full h-full object-cover" alt="Neelum Valley">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                             <span class="text-white text-3xl font-bold opacity-0 group-hover:opacity-100 transition duration-300">Neelum Valley</span>
+                        </div>
+                    </div>
+                    <div class="group relative rounded-lg overflow-hidden h-64">
+                        <img src="https://placehold.co/400x500/b45309/ffffff?text=Lahore" class="w-full h-full object-cover" alt="Lahore">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition duration-300">Lahore</span>
+                        </div>
+                    </div>
+                     <div class="group relative rounded-lg overflow-hidden h-64">
+                        <img src="https://placehold.co/400x500/1e40af/ffffff?text=Gwadar" class="w-full h-full object-cover" alt="Gwadar">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-2xl font-bold opacity-0 group-hover:opacity-100 transition duration-300">Gwadar</span>
+                        </div>
+                    </div>
+                 </div>
+             </div>
+        </section>
+
+        <!-- 7. Short Trips Section -->
+        <section id="short-trips" class="py-16">
+             <div class="container mx-auto px-6">
+                <h3 class="text-center text-3xl font-bold mb-10">Weekend & Short Trips</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Short Trip Card -->
+                    <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+                        <h4 class="text-xl font-bold">Murree Hills</h4>
+                        <p class="text-gray-600 mt-2">2 Days / 1 Night</p>
+                    </div>
+                    <!-- Short Trip Card -->
+                     <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+                        <h4 class="text-xl font-bold">Khanpur Dam</h4>
+                        <p class="text-gray-600 mt-2">Day Trip (Water Sports)</p>
+                    </div>
+                    <!-- Short Trip Card -->
+                     <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+                        <h4 class="text-xl font-bold">Thar Desert</h4>
+                        <p class="text-gray-600 mt-2">3 Days / 2 Nights</p>
+                    </div>
+                    <!-- Short Trip Card -->
+                     <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+                        <h4 class="text-xl font-bold">Hingol National Park</h4>
+                        <p class="text-gray-600 mt-2">2 Days / 1 Night</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Blog Section -->
+        <section id="blog" class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h3 class="text-center text-3xl font-bold mb-10">Travel Blog</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Blog Post 1 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/9333ea/ffffff?text=Blog+Post+1" class="w-full h-48 object-cover group-hover:opacity-80 transition duration-300" alt="Blog Post">
+                        <div class="p-6">
+                            <p class="text-sm text-gray-500 mb-2">Aug 15, 2025</p>
+                            <h4 class="text-lg font-bold mb-2">Top 5 Cheezen Jo Hunza Trip Par Karni Chahiye</h4>
+                            <a href="#" class="text-teal-600 hover:text-teal-800 font-semibold transition duration-300">Read More &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Blog Post 2 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/059669/ffffff?text=Blog+Post+2" class="w-full h-48 object-cover group-hover:opacity-80 transition duration-300" alt="Blog Post">
+                        <div class="p-6">
+                            <p class="text-sm text-gray-500 mb-2">Jul 28, 2025</p>
+                            <h4 class="text-lg font-bold mb-2">K2 Base Camp Trek Ke Liye Packing Guide</h4>
+                            <a href="#" class="text-teal-600 hover:text-teal-800 font-semibold transition duration-300">Read More &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Blog Post 3 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/c2410c/ffffff?text=Blog+Post+3" class="w-full h-48 object-cover group-hover:opacity-80 transition duration-300" alt="Blog Post">
+                        <div class="p-6">
+                            <p class="text-sm text-gray-500 mb-2">Jul 10, 2025</p>
+                            <h4 class="text-lg font-bold mb-2">Pakistan Mein Solo Female Traveler Ke Liye Tips</h4>
+                            <a href="#" class="text-teal-600 hover:text-teal-800 font-semibold transition duration-300">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-lg font-bold mb-4">TRIP WITH US</h4>
+                    <p class="text-gray-400">Pakistan ke khoobsurat maqamat ki sair karein, hamare saath.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul>
+                        <li class="mb-2"><a href="./tours.html" class="hover:text-teal-400 transition duration-300">Tours</a></li>
+                        <li class="mb-2"><a href="#treks" class="hover:text-teal-400 transition duration-300">Treks</a></li>
+                        <li class="mb-2"><a href="#destination" class="hover:text-teal-400 transition duration-300">Destinations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <p class="text-gray-400">info@tripwithus.pk</p>
+                    <p class="text-gray-400">+92 300 1234567</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Scan to Visit</h4>
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://tripwithus.pk" alt="QR Code for tripwithus.pk" class="rounded-lg bg-white p-1">
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8 border-t border-gray-700 pt-6">
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                           <!-- Facebook Icon -->
+                           <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v2.385z"/></svg>
+                        </a>
+                         <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                           <!-- Instagram Icon -->
+                           <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.584-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.584.069-4.85c.149-3.225 1.664-4.771 4.919-4.919 1.266.058 1.644.07 4.85.07zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.058-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="text-right text-gray-400 text-sm self-end">
+                    &copy; 2025 TRIP WITH US. All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // JavaScript for Mobile Menu
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // JavaScript for Active Navigation Link on Scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('header .nav-link');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.6 // 60% of the section must be visible
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            let activeFound = false;
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !activeFound) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        // Check href for both relative and absolute paths
+                        if (link.getAttribute('href').includes(`#${id}`)) {
+                            link.classList.add('active');
+                            activeFound = true; // Mark that we found the active section
+                        }
+                    });
+                }
+            });
+             // Fallback for home when scrolling to top
+            if (!activeFound && window.scrollY < 300) {
+                 navLinks.forEach(link => {
+                     link.classList.remove('active');
+                     if (link.getAttribute('href') === '#home') {
+                         link.classList.add('active');
+                     }
+                 });
+            }
+        }, observerOptions);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+    </script>
+
+
+</body>
+</html>
